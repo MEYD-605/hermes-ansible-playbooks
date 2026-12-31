@@ -1,5 +1,9 @@
 # hermes-ansible-playbooks
 
+> **Historical reference:** repo นี้เป็น historical reference ของยุค Hermes Agent (Aug 2026) ใช้สำหรับอ้างอิงเท่านั้น
+> ชุดใช้งานจริงยุค OpenMausBot ถูกย้ายไปเป็น private fleet playbooks แล้ว
+> ไม่แนะนำให้รัน playbook ในนี้กับเครื่องจริงโดยไม่ตรวจสอบก่อน
+
 Public Ansible playbooks for [Hermes Agent](https://github.com/NousResearch/hermes-agent) nodes.
 
 Three jobs, three playbooks. Do not mix them.

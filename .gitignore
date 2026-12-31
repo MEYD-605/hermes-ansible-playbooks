@@ -25,3 +25,8 @@ __pycache__/
 # Temp skill archives produced by playbooks
 /tmp/hermes_fleet_skills.tar.gz
 hermes_fleet_skills.tar.gz
+
+# Local state from ansible runs / macOS metadata
+.ansible/
+.metadata_never_index
+**/.metadata_never_index
